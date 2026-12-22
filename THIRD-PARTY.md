@@ -122,6 +122,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ## Motion capture
 
-Character movement is derived from the CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu (clips 07_02, 08_01, 16_36, 16_46, 18_08 and 77_02), using the BVH conversion by Bruce Hahne (cgspeed). The data is free to use in research and commercial projects.
+Character movement is derived from the CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu (clips 02_01, 08_01, 16_35, 16_45, 18_08 and 77_02), using the BVH conversion by Bruce Hahne (cgspeed). The data is free to use in research and commercial projects.
 
 The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
