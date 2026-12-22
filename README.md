@@ -6,4 +6,6 @@ A small 3D open-world browser game about transporting dangerous goods in Canada.
 
 The game is password protected: `index.html` holds an encrypted copy that opens in the browser with the password. It plays best on a laptop with a keyboard. Press M for the map and controls.
 
+The tank truck carries a live liquid simulation: the load surges, reflects off the tank ends and pushes back on the truck. Press X while driving it to see inside the tank.
+
 Built with [three.js](https://threejs.org) (MIT) and the [Barlow](https://github.com/jpt/barlow) typeface (SIL Open Font License). See `THIRD-PARTY.md`.
